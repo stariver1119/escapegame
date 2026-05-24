@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101113" />
+    <meta
+      name="description"
+      content="마지막 전시실에 갇힌 플레이어가 단서를 찾아 탈출하는 짧은 한국어 방탈출 게임"
+    />
+    <title>마지막 전시실</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-label="방탈출 게임 마지막 전시실">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">Escape Room</p>
+          <h1>마지막 전시실</h1>
+        </div>
+        <div class="status">
+          <span id="timer">00:00</span>
+          <button id="resetBtn" class="icon-btn" type="button" title="처음부터">↺</button>
+        </div>
+      </section>
+
+      <section class="game-shell">
+        <aside class="panel left-panel" aria-label="단서와 인벤토리">
+          <div class="panel-section">
+            <h2>인벤토리</h2>
+            <div id="inventory" class="inventory" aria-live="polite"></div>
+          </div>
+          <div class="panel-section">
+            <h2>단서</h2>
+            <ul id="clues" class="clues"></ul>
+          </div>
+        </aside>
+
+        <section class="room-wrap">
+          <div id="room" class="room" aria-label="전시실">
+            <div class="wall back-wall"></div>
+            <div class="wall side-wall left"></div>
+            <div class="wall side-wall right"></div>
+            <div class="floor"></div>
+
+            <button class="hotspot painting" type="button" data-target="painting" aria-label="그림 확인">
+              <span class="frame">
+                <span class="canvas-art"></span>
+              </span>
+            </button>
+            <button class="hotspot clock" type="button" data-target="clock" aria-label="시계 확인">
+              <span class="clock-face"><span></span></span>
+            </button>
+            <button class="hotspot shelf" type="button" data-target="shelf" aria-label="책장 확인">
+              <span class="book b1"></span><span class="book b2"></span><span class="book b3"></span>
+              <span class="book b4"></span><span class="book b5"></span>
+            </button>
+            <button class="hotspot safe" type="button" data-target="safe" aria-label="금고 확인">
+              <span class="safe-door"><span class="safe-dial"></span></span>
+            </button>
+            <button class="hotspot desk" type="button" data-target="desk" aria-label="책상 확인">
+              <span class="desk-top"></span><span class="desk-leg l"></span><span class="desk-leg r"></span>
+            </button>
+            <button class="hotspot rug" type="button" data-target="rug" aria-label="러그 확인"></button>
+            <button class="hotspot exit-door" type="button" data-target="door" aria-label="문 확인">
+              <span class="door-panel"></span><span class="door-knob"></span>
+            </button>
+          </div>
+        </section>
+
+        <aside class="panel log-panel" aria-label="게임 기록">
+          <div class="panel-section">
+            <h2>상황</h2>
+            <div id="log" class="log" aria-live="polite"></div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <dialog id="modal" class="modal">
+      <form method="dialog">
+        <button class="close" value="close" aria-label="닫기">×</button>
+      </form>
+      <div id="modalBody"></div>
+    </dialog>
+
+    <template id="endingTemplate">
+      <div class="ending">
+        <p class="eyebrow">Clear</p>
+        <h2>탈출 성공</h2>
+        <p>문 너머에서 새벽빛이 들어온다. 마지막 전시실의 잠금 장치가 조용히 풀렸다.</p>
+        <button id="playAgain" class="primary" type="button">다시 플레이</button>
+      </div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>

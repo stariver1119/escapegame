@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">마지막 전시실 앱 아이콘</title>
+  <desc id="desc">어두운 전시실 문과 금색 열쇠 구멍이 있는 방탈출 게임 아이콘</desc>
+  <rect width="1024" height="1024" rx="220" fill="#101113"/>
+  <path d="M188 874h648V202c0-42-34-76-76-76H264c-42 0-76 34-76 76v672Z" fill="#242a30"/>
+  <path d="M262 874V242c0-26 21-47 47-47h406c26 0 47 21 47 47v632H262Z" fill="#6f432b"/>
+  <path d="M318 274h388v556H318V274Z" fill="#8a5735"/>
+  <path d="M366 328h292v184H366V328Zm0 236h292v216H366V564Z" fill="#5c3525" opacity=".55"/>
+  <circle cx="650" cy="538" r="44" fill="#d4a84e"/>
+  <path d="M650 558v94" stroke="#d4a84e" stroke-width="34" stroke-linecap="round"/>
+  <path d="M464 118h96v126h-96z" fill="#d4a84e"/>
+  <path d="M432 128h160v52H432z" fill="#f0cf74"/>
+  <path d="M216 874h592" stroke="#d4a84e" stroke-width="38" stroke-linecap="round"/>
+</svg>
